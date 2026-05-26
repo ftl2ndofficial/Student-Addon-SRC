@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "kingmc",
+  "version": "1.21.11",
+  "name": "KingMC",
+  "description": "KingMC addon for meteor",
+  "authors": [
+    "KingMC"
+  ],
+  "icon": "assets/kingmc/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.example.addon.AddonTemplate"
+    ]
+  },
+  "mixins": [
+    "addon-template.mixins.json"
+  ],
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["1.21.11"],
+    "meteor-client": "*"
+  }
+}
