@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"student","version":"1.21.11","name":"Student","description":"Student addon for meteor","authors":["Student"],"icon":"icon.png","environment":"client","entrypoints":{"meteor":["o"]},"mixins":["student-addon.mixins.json"],"depends":{"java":"\u003e\u003d21","minecraft":["1.21.11"],"meteor-client":"*"}}

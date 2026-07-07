@@ -1,0 +1,27 @@
+{
+  "required": true,
+  "package": "com.student.addon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CameraMixin",
+    "MouseMixin",
+    "InGameHudMixin",
+    "TotemOverlayRendererMixin",
+    "HandScaleMixin",
+    "CrafterScreenMixin",
+    "HandledScreenAccessor",
+    "MixinGameRenderer",
+    "PlayerMixin",
+    "KeyboardInputMixin",
+    "MixinEntityRenderDispatcher",
+    "IHandledScreen",
+    "ICreativeSlot",
+    "MixinItemModelManager",
+    "MixinHandledScreen",
+    "MixinItemStack",
+    "MixinTitleScreen"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
