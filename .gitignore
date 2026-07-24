@@ -1,0 +1,6 @@
+jadx_out/
+.gradle/
+build/
+.idea/
+*.class
+temp_cfr/
